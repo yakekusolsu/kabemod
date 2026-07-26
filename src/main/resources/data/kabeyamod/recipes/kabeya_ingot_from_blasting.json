@@ -1,0 +1,9 @@
+{
+  "type": "minecraft:blasting",
+  "ingredient": {
+    "tag":"kabeyamod:kabeya_ores"
+  },
+  "result": "kabeyamod:kabeya_ingot",
+  "experience": 0.7,
+  "cookingtime": 100
+}

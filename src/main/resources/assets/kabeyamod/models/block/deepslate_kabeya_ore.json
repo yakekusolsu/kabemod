@@ -1,0 +1,6 @@
+{
+  "parent": "minecraft:block/cube_all",
+  "textures": {
+    "all": "kabeyamod:block/deepslate_kabeya_block"
+  }
+}

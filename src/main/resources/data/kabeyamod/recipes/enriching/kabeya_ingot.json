@@ -1,0 +1,11 @@
+{
+  "type":"mekanism:enriching",
+  "input":{
+    "ingredient":{
+      "item":"kabeyamod:kabeya_dust"
+    }
+  },
+  "output":{
+    "item":"kabeyamod:kabeya_ingot"
+  }
+}

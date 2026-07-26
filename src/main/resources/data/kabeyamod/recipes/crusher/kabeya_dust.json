@@ -1,0 +1,12 @@
+{
+  "type": "mekanism:crushing",
+  "input": {
+    "ingredient": {
+      "item": "kabeyamod:kabeya_ore"
+    }
+  },
+  "output": {
+    "item": "kabeyamod:kabeya_dust",
+    "count": 2
+  }
+}
